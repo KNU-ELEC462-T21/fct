@@ -2,6 +2,8 @@
 
 **한국어** | [English](README.en.md)
 
+https://github.com/user-attachments/assets/96b5fce2-3adc-445a-ad1b-77413f1e4739
+
 **File Compression Transfer** — 병렬 멀티 TCP 연결, 적응형 zlib 청크 압축, CRC32·SHA-256 무결성 검증 및 비트맵 기반 이어받기를 지원하는 C 기반 파일 전송 CLI 도구입니다.
 
 ## 빌드 방법
