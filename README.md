@@ -134,7 +134,7 @@ fct/
 │   ├── network.c       # TCP 소켓 연결, 타임아웃 I/O 및 제어·메타·청크·비트맵 프레임 직렬화
 │   ├── worker.c        # CRC32 검증 및 선택적 청크 전송을 지원하는 멀티 TCP 병렬 워커
 │   ├── compress.c      # 적응형/강제 zlib 청크 압축·복원
-│   ├── checksum.c      # IEEE CRC32 및 FIPS 180-4 SHA-256 체크섬 계산
+│   ├── checksum.c      # IEEE CRC32(zlib) 및 SHA-256(OpenSSL libcrypto EVP) 체크섬 계산
 │   ├── bitmap.c        # 완료 청크 비트맵 관리 및 원자적 체크포인트 파일 영속화
 │   ├── file_reader.c   # 청크 단위 파일 읽기
 │   ├── file_writer.c   # 비순차 청크 쓰기, 공간 사전 할당 및 기존 부분 파일 재열기
