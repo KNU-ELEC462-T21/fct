@@ -132,7 +132,7 @@ fct/
 │   ├── network.c       # TCP socket connections, timed I/O, and control/meta/chunk/bitmap framing
 │   ├── worker.c        # Multi-TCP parallel send/receive workers with CRC32 & selective transfer
 │   ├── compress.c      # Adaptive and forced zlib chunk compression/decompression
-│   ├── checksum.c      # IEEE CRC32 and FIPS 180-4 SHA-256 checksum computation
+│   ├── checksum.c      # IEEE CRC32 (zlib) and SHA-256 (OpenSSL libcrypto EVP) checksum computation
 │   ├── bitmap.c        # Completed-chunk bitmap tracking and atomic checkpoint persistence
 │   ├── file_reader.c   # Chunk-based file reading
 │   ├── file_writer.c   # Out-of-order chunk writing, preallocation, and partial-file reopening
